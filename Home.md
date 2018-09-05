@@ -12,5 +12,5 @@ With CreateTables.class you will create the database tables and with CreateData.
 
 The database will be in a local file (/tmp/jpadb) config in persistence.xml.
 
-You can see an overview [here](https://youtu.be/M6SuT4dOkB0).
+You can see an overview [here](https://fabianafreiredearaujo.wordpress.com/2018/09/04/jpa/).
 
